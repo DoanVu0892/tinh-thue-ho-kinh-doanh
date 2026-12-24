@@ -6,6 +6,6 @@ Xem trang: https://doanvu0892.github.io/tinh-thue-ho-kinh-doanh/
 
 - `index.html`: giao diện và câu hỏi thường gặp
 - `thue.js`: tham số và công thức thuế, sửa ở đây khi luật thay đổi
-- `qr.png`: thêm ảnh mã QR với tên này để hiện phần ủng hộ
+- `qr.png`: mã QR nhận ủng hộ, xóa file này thì phần ủng hộ tự ẩn
 
 Kết quả chỉ để tham khảo, không thay thế tư vấn của cơ quan thuế.

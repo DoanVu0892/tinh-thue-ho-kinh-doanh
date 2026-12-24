@@ -2,7 +2,7 @@
 
 Trang tính nhanh: doanh thu đã chạm ngưỡng 1 tỷ chưa, ước tính thuế GTGT và TNCN, kèm sổ Excel ghi doanh thu miễn phí.
 
-Xem trang: https://david0892.github.io/tinh-thue-ho-kinh-doanh/
+Xem trang: https://doanvu0892.github.io/tinh-thue-ho-kinh-doanh/
 
 - `index.html`: giao diện và câu hỏi thường gặp
 - `thue.js`: tham số và công thức thuế, sửa ở đây khi luật thay đổi
